@@ -1,0 +1,15 @@
+# cloned third-party repos (not ours)
+CPSP/
+FastVID/
+V-AURA/
+VGGSound/
+repos/
+
+# large downloads
+data/
+models/
+
+# python
+__pycache__/
+*.pyc
+.venv/

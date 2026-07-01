@@ -13,3 +13,7 @@ models/
 __pycache__/
 *.pyc
 .venv/
+
+# reference papers (cite, don't vendor) and scratch
+*.pdf
+scratch_*.txt

@@ -17,3 +17,9 @@ __pycache__/
 # reference papers (cite, don't vendor) and scratch
 *.pdf
 scratch_*.txt
+
+# curated + generated training media (large, regenerable via curate.py / augment.py)
+data/vggsound_clips/
+data/train_clips/
+data/vggsound.csv
+data/curate_log.csv
